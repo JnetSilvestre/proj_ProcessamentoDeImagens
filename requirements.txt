@@ -1,0 +1,7 @@
+# Todas já vêm instaladas no Google Colab
+numpy
+opencv-python
+matplotlib
+scikit-learn
+tensorflow
+kagglehub

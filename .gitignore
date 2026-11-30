@@ -1,0 +1,16 @@
+# dataset (não vai para o repositório)
+dataset/
+data/
+train/
+test/
+*.csv
+
+# modelos treinados
+*.keras
+*.h5
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
