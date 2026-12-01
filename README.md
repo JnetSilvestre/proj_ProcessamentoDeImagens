@@ -8,8 +8,8 @@ Projeto Final da disciplina de **Processamento de Imagens** — classificação 
 
 ## Links
 
-- **Repositório (código):*https://github.com/JnetSilvestre/proj_ProcessamentoDeImagens.git* 
-- **Vídeo de apresentação:*https://drive.google.com/drive/folders/1fCPIqTtYfw5urbkWpO1uxMGqnLka_IIP?usp=sharing* 
+- **Repositório (código):** [Github] https://github.com/JnetSilvestre/proj_ProcessamentoDeImagens.git
+- **Vídeo de apresentação:** [Drive] https://drive.google.com/drive/folders/1fCPIqTtYfw5urbkWpO1uxMGqnLka_IIP?usp=sharing
 - **Dataset:** [Coffee Bean Dataset (Resized 224 x 224) — Kaggle](https://www.kaggle.com/datasets/gpiosenka/coffee-bean-dataset-resized-224-x-224)
 
 ## Dataset
